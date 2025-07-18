@@ -1,2 +1,5 @@
-name = "app"
-pages_build_output_dir = "./build"
+name = "your-pages-project-name"  
+type = "javascript"  # optional for React; can be omitted
+account_id = "f24393add809eeb9a592d9ebd7e8a3e0"
+project_name = "portfolio"
+compatibility_date = "2025-07-18"
