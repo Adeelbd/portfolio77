@@ -54,7 +54,7 @@ const LeftPage1 = () => {
             className="w-32 h-32 object-cover rounded-full border-4 border-white"
           />
         </div>
-        <p className="text-lg text-white text-center pt-4">TALAL HAIDER</p>
+        <p className="text-lg text-white text-center pt-4">TALAL HAIDER MUSTAQ</p>
 
         {/* Social Icons */}
         <div className="flex items-center justify-center gap-2 py-6">

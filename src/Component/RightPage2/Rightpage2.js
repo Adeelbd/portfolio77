@@ -45,7 +45,7 @@ My passion lies in building smart, efficient, and sustainable solutions. I belie
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
           <div>
             <p className='text-2xl'><span className="font-semibold text-2xl">Birthday:</span><span className='italic text-gray-600'>20 May 2002</span></p>
-            <p className='text-2xl pt-6'><span className="font-semibold">Website:</span><span className='text-gray-600'> www.example.com</span></p>
+           
             <p className='text-2xl pt-6'><span className="font-semibold">Phone:</span><span className='text-gray-600'>0316-0049-870</span></p>
             <p className='text-2xl pt-6'><span className="font-semibold ">City:</span><span className='text-gray-600'> Islamabad,Pakistan</span></p>
           </div>
@@ -53,11 +53,11 @@ My passion lies in building smart, efficient, and sustainable solutions. I belie
             <p className='text-2xl'><span className="font-semibold">Age:</span><span className='text-gray-600'>22</span></p>
             <p className='text-2xl pt-6'><span className="font-semibold">Degree:</span><span className='text-gray-600'>Bachelor</span></p>
             <p className='text-2xl pt-6'><span className="font-semibold">Email:</span><span className='text-gray-600'>talalhaidermushtaq<br/>@gmail.com</span></p>
-            <p className='text-2xl pt-6'> <span className="font-semibold">Freelance:</span><span className='text-gray-600'>Available</span></p>
+          
           </div>
         </div>
 
-        <p className="mt-4 text-gray-700 text-sm">
+        <p className="mt-8 text-gray-700 text-sm">
          By choosing responsibilities, we take on work and accept pain and hardship…
         </p>
       </div>

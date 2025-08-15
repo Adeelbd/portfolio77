@@ -37,19 +37,29 @@ const RightPage5 = () => {
         <h3 className="font-semibold">BS Electrical Engineering</h3>
         <p className=" italic">2020 - 2025</p>
         <p className=" italic">COMSATS University Islamabad, Pakistan</p>
-        <p className=" text-gray-500">CGPA:2.55</p>
+        <p className=" text-gray-500">CGPA:2.22</p>
          <p className=" italic">Achievements</p>
          <p className=" text-gray-500">3rd Position in Robian Competition</p>
 
       </div>
       <div className="border-l-2 border-blue-500 pl-4 relative">
         <div className="absolute -left-3 top-0 w-4 h-4 bg-blue-500 rounded-full"></div>
-        <h3 className="font-semibold">Intermediate in Pre-Engineering</h3>
+        <h3 className="font-semibold">Matriculation</h3>
         <p className=" italic">2015 - 2017</p>
         <p className=" italic">Masali Zakria Secondary School for boys,Sheikhupura</p>
         <p className=" text-gray-500">Marks: 922/1100</p>
          <p className=" italic">Specialization</p>
          <p className=" text-gray-500">Science group</p>
+
+      </div>
+      <div className="border-l-2 border-blue-500 pl-4 relative">
+        <div className="absolute -left-3 top-0 w-4 h-4 bg-blue-500 rounded-full"></div>
+        <h3 className="font-semibold">Intermediate in Pre-Engineering</h3>
+        <p className=" italic">2018 - 2020</p>
+        <p className=" italic">Abdalian Science Higher Secondary School,Muzafargarh</p>
+        <p className=" text-gray-500">Marks: 862/1100</p>
+         
+         
 
       </div>
       {/* More degrees... */}
